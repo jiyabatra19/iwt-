@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+
+    <!-- Viewport Meta Tag -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* Basic Styling */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            font-size: 1rem;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+            font-size: 2vw;
+        }
+
+        nav {
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 1vh;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1em;
+            font-size: 1rem;
+        }
+
+        nav a:hover {
+            background-color: gray;
+        }
+
+        .container {
+            width: 90%;
+            margin: 2vh auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2%;
+        }
+
+        .news {
+            background-color: white;
+            padding: 2%;
+            margin-bottom: 2%;
+            width: 28%;
+            border-radius: 10px;
+        }
+
+        .news h2 {
+            color: darkblue;
+            font-size: 1.4rem;
+        }
+
+        .news p {
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        footer {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        /* Tablet Breakpoint */
+        @media (max-width: 768px) {
+            header {
+                font-size: 4vw;
+            }
+
+            .news {
+                width: 45%;
+            }
+        }
+
+        /* Mobile Breakpoint */
+        @media (max-width: 480px) {
+            header {
+                font-size: 5vw;
+            }
+
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .container {
+                flex-direction: column;
+            }
+
+            .news {
+                width: 96%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News Portal</h1>
+        <p>Your Daily News Destination</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Politics</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+        <a href="#">Entertainment</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>
+                New technologies are changing the world.
+                Artificial Intelligence is becoming popular.
+            </p>
+        </div>
+
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>
+                Cricket and football continue to attract
+                millions of fans around the world.
+            </p>
+        </div>
+
+        <div class="news">
+            <h2>Education News</h2>
+            <p>
+                Online learning is helping students
+                improve their knowledge and skills.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Copyright 2026 Daily News Portal</p>
+    </footer>
+
+</body>
+</html>

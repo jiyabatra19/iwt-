@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Welcome Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        /* Pseudo-element ::before */
+        h1::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* Pseudo-element ::after */
+        h1::after {
+            content: " ★";
+            color: orange;
+        }
+
+        .box {
+            background-color: white;
+            padding: 25px;
+            margin: 30px auto;
+            width: 60%;
+            border-radius: 10px;
+        }
+
+        /* Pseudo-class :hover */
+        button:hover {
+            background-color: green;
+            color: white;
+        }
+
+        /* Pseudo-class :active */
+        button:active {
+            background-color: red;
+        }
+
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* Pseudo-class :first-child */
+        p:first-child {
+            color: purple;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::first-letter */
+        .description::first-letter {
+            font-size: 30px;
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Pseudo-element ::selection */
+        p::selection {
+            background-color: yellow;
+            color: black;
+        }
+
+        /* Pseudo-class :focus */
+        input:focus {
+            border: 2px solid blue;
+            background-color: lightyellow;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to My College</h1>
+
+    <div class="box">
+
+        <p>Welcome First Year Students!</p>
+
+        <p class="description">
+            Our college provides quality education
+            and helps students develop technical skills.
+        </p>
+
+        <h3>Student Registration</h3>
+
+        <input type="text" placeholder="Enter your name">
+
+        <br><br>
+
+        <button>Join Now</button>
+
+    </div>
+
+</body>
+</html>

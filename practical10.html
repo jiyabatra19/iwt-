@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>First Year Student Portal</title>
+</head>
+
+<body>
+
+    <!-- Skip Navigation -->
+    <a href="#main-content">Skip to Main Content</a>
+
+    <!-- Header -->
+    <header>
+        <h1> First Year Student Portal</h1>
+        <p>Welcome to your college academic dashboard!</p>
+
+        <!-- Navigation Menu -->
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#profile">My Profile</a></li>
+                <li><a href="#subjects">My Subjects</a></li>
+                <li><a href="#timetable">Timetable</a></li>
+                <li><a href="#notices">Notices</a></li>
+                <li><a href="#feedback">Feedback</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main id="main-content" tabindex="-1">
+
+        <!-- Home -->
+        <section id="home">
+            <h2>Welcome, First Year Student!</h2>
+            <p>
+                This portal helps you manage your first-year
+                academic activities, subjects, attendance and notices.
+            </p>
+
+            <img src="college.jpg"
+                 alt="College campus building"
+                 width="300">
+        </section>
+
+        <hr>
+
+        <!-- Student Profile -->
+        <section id="profile">
+            <h2>My Student Profile</h2>
+
+            <p><strong>Name:</strong> Jiya</p>
+            <p><strong>Course:</strong> B.Tech</p>
+            <p><strong>Year:</strong> First Year</p>
+            <p><strong>Semester:</strong> First Semester</p>
+            <p><strong>Roll Number:</strong> 101</p>
+            <p><strong>Attendance:</strong> 85%</p>
+        </section>
+
+        <hr>
+
+        <!-- Subjects -->
+        <section id="subjects">
+            <h2>My First Year Subjects</h2>
+
+            <article>
+                <h3>Programming in C</h3>
+                <p>Learn programming basics, loops, arrays and functions.</p>
+                <button type="button">View Subject</button>
+            </article>
+
+            <article>
+                <h3>Mathematics</h3>
+                <p>Study calculus, matrices and differential equations.</p>
+                <button type="button">View Subject</button>
+            </article>
+
+            <article>
+                <h3>Physics</h3>
+                <p>Learn basic concepts of engineering physics.</p>
+                <button type="button">View Subject</button>
+            </article>
+
+            <article>
+                <h3>Basic Electrical Engineering</h3>
+                <p>Understand electrical circuits and components.</p>
+                <button type="button">View Subject</button>
+            </article>
+
+            <article>
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and basic JavaScript.</p>
+                <button type="button">View Subject</button>
+            </article>
+
+            <article>
+                <h3>Communication Skills</h3>
+                <p>Improve speaking, writing and presentation skills.</p>
+                <button type="button">View Subject</button>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- Timetable -->
+        <section id="timetable">
+            <h2>Class Timetable</h2>
+
+            <table border="1">
+                <caption>First Semester Weekly Timetable</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Day</th>
+                        <th scope="col">9 AM - 10 AM</th>
+                        <th scope="col">10 AM - 11 AM</th>
+                        <th scope="col">11 AM - 12 PM</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">Monday</th>
+                        <td>Mathematics</td>
+                        <td>Programming</td>
+                        <td>Physics</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Tuesday</th>
+                        <td>Web Development</td>
+                        <td>Mathematics</td>
+                        <td>Communication Skills</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Wednesday</th>
+                        <td>Physics</td>
+                        <td>Programming</td>
+                        <td>Electrical Engineering</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Thursday</th>
+                        <td>Mathematics</td>
+                        <td>Web Development</td>
+                        <td>Physics</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">Friday</th>
+                        <td>Programming</td>
+                        <td>Electrical Engineering</td>
+                        <td>Communication Skills</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <hr>
+
+        <!-- Notices -->
+        <section id="notices">
+            <h2>Latest College Notices</h2>
+
+            <article>
+                <h3>📢 Internal Examination</h3>
+                <p>First semester internal examinations are approaching.</p>
+            </article>
+
+            <article>
+                <h3>📢 Assignment Submission</h3>
+                <p>Submit your C programming and Mathematics assignments on time.</p>
+            </article>
+
+            <article>
+                <h3>📢 Freshers Party</h3>
+                <p>First-year students are invited to the college fresher's event.</p>
+            </article>
+
+            <article>
+                <h3>📢 Attendance Reminder</h3>
+                <p>Maintain at least the required attendance in all subjects.</p>
+            </article>
+        </section>
+
+        <hr>
+
+        <!-- Feedback Form -->
+        <section id="feedback">
+            <h2>Student Feedback Form</h2>
+
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Details</legend>
+
+                    <label for="name">Student Name:</label><br>
+                    <input type="text" id="name"
+                           name="student_name"
+                           placeholder="Enter your name"
+                           autocomplete="name"
+                           required>
+                    <br><br>
+
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           autocomplete="email"
+                           required>
+                    <br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Feedback Details</legend>
+
+                    <label for="subject">Select Subject:</label><br>
+                    <select id="subject" name="subject" required>
+                        <option value="">Choose a subject</option>
+                        <option>Programming in C</option>
+                        <option>Mathematics</option>
+                        <option>Physics</option>
+                        <option>Web Development</option>
+                        <option>Electrical Engineering</option>
+                        <option>Communication Skills</option>
+                    </select>
+                    <br><br>
+
+                    <label for="rating">Rate Your Experience:</label><br>
+                    <select id="rating" name="rating" required>
+                        <option value="">Select rating</option>
+                        <option>Excellent</option>
+                        <option>Good</option>
+                        <option>Average</option>
+                        <option>Poor</option>
+                    </select>
+                    <br><br>
+
+                    <label for="comments">Your Feedback:</label><br>
+                    <textarea id="comments"
+                              name="comments"
+                              rows="5"
+                              cols="35"
+                              placeholder="Write your feedback here..."
+                              required></textarea>
+                    <br><br>
+                </fieldset>
+
+                <button type="submit">Submit Feedback</button>
+                <button type="reset">Reset Form</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <h3>First Year Student Portal</h3>
+
+        <address>
+            Contact:
+            <a href="mailto:college@example.com">
+                college@example.com
+            </a>
+        </address>
+
+        <p>&copy; 2026 College Student Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

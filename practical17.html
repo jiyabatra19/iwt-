@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Activity Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+            animation: slide 2s ease-in-out;
+        }
+
+        /* Keyframe Animation */
+        @keyframes slide {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        /* Card Styling */
+        .card {
+            background-color: white;
+            width: 250px;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px gray;
+
+            /* Transition */
+            transition: transform 0.5s, box-shadow 0.5s;
+        }
+
+        /* Transform and Transition */
+        .card:hover {
+            transform: scale(1.08) rotate(2deg);
+            box-shadow: 0 8px 15px gray;
+        }
+
+        /* Image Transform */
+        img {
+            width: 100%;
+            height: 150px;
+            border-radius: 8px;
+            transition: transform 0.5s;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Button Transition */
+        button {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.5s,
+                        transform 0.5s;
+        }
+
+        button:hover {
+            background-color: green;
+            transform: translateY(-5px);
+        }
+
+        /* Keyframe Animation */
+        .welcome {
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to Student Activity Portal</h1>
+
+    <h2 class="welcome">Explore Your Interests!</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="https://placehold.co/300x180?text=Sports"
+                 alt="Sports activity">
+            <h2>Sports</h2>
+            <p>Participate in exciting sports activities.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/300x180?text=Music"
+                 alt="Music activity">
+            <h2>Music</h2>
+            <p>Discover your musical talents.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="https://placehold.co/300x180?text=Coding"
+                 alt="Coding activity">
+            <h2>Coding</h2>
+            <p>Improve your programming skills.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

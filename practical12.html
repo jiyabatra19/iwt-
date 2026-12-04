@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            color: black;
+        }
+
+        /* Class Selector */
+        .profile {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border: 2px solid blue;
+        }
+
+        /* ID Selector */
+        #name {
+            color: darkblue;
+            text-align: center;
+        }
+
+        /* Attribute Selector */
+        input[type="email"] {
+            background-color: lightyellow;
+            border: 2px solid green;
+        }
+
+        /* Combined Selector */
+        .profile p {
+            font-size: 18px;
+            color: darkgreen;
+        }
+
+        /* Specificity Example */
+        p {
+            color: red;
+        }
+
+        #special {
+            color: purple;
+        }
+
+        /* Inheritance */
+        .profile {
+            font-family: Georgia;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+
+        <h1 id="name">Student Profile</h1>
+
+        <h2>Personal Information</h2>
+
+        <p>Name: Jiya</p>
+        <p>Course: Computer Science Engineering</p>
+        <p>Year: First Year</p>
+
+        <p id="special">
+            I am learning HTML and CSS.
+        </p>
+
+        <h2>Contact Details</h2>
+
+        <label>Email:</label>
+        <input type="email" value="student@gmail.com">
+
+        <br><br>
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>
